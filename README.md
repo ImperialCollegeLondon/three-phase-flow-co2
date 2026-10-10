@@ -10,7 +10,7 @@ This repository contains Python scripts, ECLIPSE 100 (E100) simulation input, an
 
 This work investigates one-dimensional CO₂–oil–water flow under immiscible and near-miscible conditions, with applications to enhanced oil recovery and CO₂ storage.
 
-The framework combines analytical wave analysis, finite-difference simulations, and ECLIPSE 100 simulations to investigate saturation profiles, cumulative oil recovery, and the amount of CO₂ stored.
+The framework combines analytical rarefaction wave analysis, shocks generated through the elliptic region and shock locus, water- and oil-bank formation, and finite-difference simulations to investigate saturation profiles, incremental oil recovery, and the amount of CO₂ stored. The results are then compared with ECLIPSE 100 simulations.
 
 Both the code and the corresponding results are provided for each of the three components below.
 
